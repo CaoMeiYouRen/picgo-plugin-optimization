@@ -93,7 +93,7 @@
   "dependencies": {
     "file-type": "^22.3.0",
     "fs-extra": "^11.4.1",
-    "image-size": "^2.1.0",
+    "image-size": "^2.2.0",
     "sharp": "^0.35.5",
     "tslib": "^2.9.1"
   },
