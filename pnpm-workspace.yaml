@@ -44,3 +44,5 @@ overrides:
   'uvu>diff': ^5.2.2
   ini@^1: ^1.3.6
   postcss: ^8.5.18
+  cross-spawn@6: ^6.0.8
+  cross-spawn@7: ^7.1.1
