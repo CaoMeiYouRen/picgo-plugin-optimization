@@ -33,7 +33,7 @@
 
 ## 📦 依赖要求
 
--   node >=18
+-   node ^22.13.0 || >=24
 
 ## 🚀 安装
 
@@ -228,7 +228,7 @@ picgo.use(require("picgo-plugin-optimization"));
 
 ### 🧱 版本与运行时
 
--   Node.js >= 18
+-   Node.js ^22.13.0 || >=24
 -   依赖 `sharp`，请确保你的平台能正常安装其二进制（国内网络可考虑配置镜像）
 -   若需 `avif/heif/jxl` 支持，请使用较新的 `sharp`/`libvips` 版本
 

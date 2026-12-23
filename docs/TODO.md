@@ -181,7 +181,7 @@ pnpm build
 -   `dist/index.d.mts`
     CI / Release（semantic-release）：
 -   Conventional commits -> 自动版本 & CHANGELOG
--   验证 Node >=18
+-   验证 Node ^22.13.0 || >=24
     发布后验证：
 
 ```
@@ -197,7 +197,7 @@ picgo use transformer optimization
 
 ## 12. 兼容性与边界
 
--   Node >=18（已在 engines 声明）
+-   Node ^22.13.0 || >=24（已在 engines 声明）
 -   Windows/macOS/Linux：`sharp` 预编译二进制支持
 -   WebP/AVIF 支持取决于 sharp 编译（默认开启）
 -   大文件内存：单次处理内存由 sharp 内部控制，后续可做流式或分块（非 MVP）

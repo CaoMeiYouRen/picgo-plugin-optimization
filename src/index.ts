@@ -53,8 +53,17 @@ export interface OptimizationConfig {
     skipIfLarger?: boolean // 如果转换后体积更大则回退原始
 }
 
+interface ResolvedOptimizationConfig extends OptimizationConfig {
+    format: string
+    quality: number
+    maxWidth: number
+    maxHeight: number
+    enableLogging: boolean
+    skipIfLarger: boolean
+}
+
 // 从 PicGo 配置读取当前插件配置（统一规范化类型，防御 PicGo input 类型返回字符串的问题）
-function getUserConfig(ctx: IPicGo): OptimizationConfig {
+function getUserConfig(ctx: IPicGo): ResolvedOptimizationConfig {
     const raw = (ctx.getConfig<any>('picgo-plugin-optimization') || {}) as Record<string, unknown>
     return {
         format: String(raw.format ?? ''),

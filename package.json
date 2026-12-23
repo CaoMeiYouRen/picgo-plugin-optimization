@@ -19,7 +19,7 @@
     "dist"
   ],
   "engines": {
-    "node": ">=18"
+    "node": "^22.13.0 || >=24"
   },
   "scripts": {
     "release": "semantic-release",
@@ -41,7 +41,7 @@
     "@types/debug": "^4.1.13",
     "@types/fs-extra": "^11.0.4",
     "@types/node": "^26.6.11",
-    "@vitest/coverage-v8": "4.1.12",
+    "@vitest/coverage-v8": "5.1.2",
     "commitizen": "^4.3.2",
     "commitlint": "^21.2.4",
     "commitlint-config-cmyr": "^1.0.1",
@@ -49,8 +49,8 @@
     "cz-conventional-changelog": "^3.3.0",
     "cz-conventional-changelog-cmyr": "^2.0.1",
     "debug": "^4.4.3",
-    "eslint": "^9.39.4",
-    "eslint-config-cmyr": "^2.3.1",
+    "eslint": "^10.17.0",
+    "eslint-config-cmyr": "^3.0.0",
     "husky": "^9.1.7",
     "lint-staged": "^17.6.2",
     "picgo": "^3.2.0",
@@ -59,9 +59,9 @@
     "semantic-release-cmyr-config": "^1.1.0",
     "tsdown": "^0.23.7",
     "tsx": "^4.23.15",
-    "typescript": "^5.9.3",
+    "typescript": "^6.0.3",
     "vite": "^8.4.0",
-    "vitest": "^4.1.12"
+    "vitest": "5.1.2"
   },
   "config": {},
   "changelog": {

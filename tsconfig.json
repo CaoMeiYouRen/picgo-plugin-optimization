@@ -17,10 +17,9 @@
         "resolveJsonModule": true,
         "moduleResolution": "bundler",
         "esModuleInterop": true,
-        "baseUrl": ".",
         "paths": {
             "@/*": [
-                "src/*"
+                "./src/*"
             ]
         },
         "lib": [
