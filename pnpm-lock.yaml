@@ -110,8 +110,8 @@ importers:
         specifier: ^17.6.2
         version: 17.6.2
       picgo:
-        specifier: ^3.2.0
-        version: 3.2.0(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)
+        specifier: ^3.3.4
+        version: 3.3.4(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)
       rimraf:
         specifier: ^6.1.4
         version: 6.1.4
@@ -3321,8 +3321,8 @@ packages:
   pathe@2.0.3:
     resolution: {integrity: sha512-WUjGcAqP1gQacoQe+OBJsFA7Ld4DyXuUIjZ5cc75cLHvJ7dtNsTugphxIADwspS+AraAUePCKrSVtPLFj/F88w==}
 
-  picgo@3.2.0:
-    resolution: {integrity: sha512-wZINcVuF8oP5c7CFMzhegVjMj87GguG/VTJ13VGuPVkvzaNKyYsvGsB8h2zFLlm6Jc12QPbKb40oFHIPJ3sEoA==}
+  picgo@3.3.4:
+    resolution: {integrity: sha512-4DH2QrBv+kD7tMIiB56/Ex4Y0hfNFic4TdwRysYToVJtxk7+NMYYqgWXRbPYEVW/m3c5P8MgLJGKphiMk3Atyg==}
     engines: {node: '>= 20.19.0'}
     hasBin: true
 
@@ -7448,7 +7448,7 @@ snapshots:
 
   pathe@2.0.3: {}
 
-  picgo@3.2.0(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0):
+  picgo@3.3.4(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0):
     dependencies:
       '@hono/node-server': 2.1.11(hono@4.13.28)
       '@picgo/i18n': 1.0.0
