@@ -91,7 +91,7 @@
     "url": "https://github.com/CaoMeiYouRen/picgo-plugin-optimization/issues"
   },
   "dependencies": {
-    "file-type": "^22.3.0",
+    "file-type": "^22.4.0",
     "fs-extra": "^11.4.1",
     "image-size": "^2.4.0",
     "sharp": "^0.35.5",
