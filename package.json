@@ -53,7 +53,7 @@
     "eslint-config-cmyr": "^3.0.0",
     "husky": "^9.1.7",
     "lint-staged": "^17.6.2",
-    "picgo": "^3.2.0",
+    "picgo": "^3.3.4",
     "rimraf": "^6.1.4",
     "semantic-release": "^26.0.3",
     "semantic-release-cmyr-config": "^1.1.0",
