@@ -83,8 +83,8 @@ importers:
         specifier: ^21.2.4
         version: 21.2.4(conventional-commits-parser@7.1.4)(typescript@6.0.3)
       commitlint-config-cmyr:
-        specifier: ^1.0.1
-        version: 1.0.1
+        specifier: ^2.0.0
+        version: 2.0.0
       cross-env:
         specifier: ^10.1.0
         version: 10.1.0
@@ -1632,9 +1632,9 @@ packages:
     engines: {node: ^22.23.5 || ^24.22.3 || >=26.13.1}
     hasBin: true
 
-  commitlint-config-cmyr@1.0.1:
-    resolution: {integrity: sha512-UQaiuH2FgOX2GI7Z2moJMdoYZS16LlrRdqS64ps74qxo8bvpsRKVgf2E1ER3fIkpz0265p03AdrXi0IgFDaVlg==}
-    engines: {node: '>=18'}
+  commitlint-config-cmyr@2.0.0:
+    resolution: {integrity: sha512-idE9EjTXQhVJStoh/1Z0w5iLF1S73oC8l/sbr20UXIojTYzLQ7KrEcp2grFv0/y9zxCn3GhfmrFR0RrFawAU+A==}
+    engines: {node: '>=26.13.0'}
 
   commitlint@21.2.4:
     resolution: {integrity: sha512-+zC+f2PKKecA7q3YiL1xBqxInqmJ4EVrdroOA7nDNDLvQnkrEh8fEx4TX3KKyq8ltLNrc+RBp6iFil/uxyFXOQ==}
@@ -5676,7 +5676,7 @@ snapshots:
       - '@types/node'
       - babel-plugin-macros
 
-  commitlint-config-cmyr@1.0.1:
+  commitlint-config-cmyr@2.0.0:
     dependencies:
       '@commitlint/config-conventional': 21.3.0
 
